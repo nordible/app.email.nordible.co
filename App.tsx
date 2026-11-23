@@ -69,6 +69,7 @@ import { toast } from './src/stores/toast-store';
 import { useNetworkStore } from './src/stores/network-store';
 import { useUpdatesStore } from './src/stores/updates-store';
 import { UpdateBanner } from './src/components/UpdateBanner';
+import { AnnouncementBanner } from './src/components/AnnouncementBanner';
 import { PushOnboardingPrompt } from './src/components/PushOnboardingPrompt';
 import { ToastHost } from './src/components/ToastHost';
 import { UndoSnackbar } from './src/components/UndoSnackbar';
@@ -260,6 +261,7 @@ function MainTabsNavigator({ navigation }: NativeStackScreenProps<RootStackParam
 
   return (
     <View style={{ flex: 1, backgroundColor: c.background, paddingBottom: isSplit ? bottomInset : 0 }}>
+      <AnnouncementBanner />
       <UpdateBanner />
       <OfflineCacheBanner />
       <PushOnboardingPrompt />
