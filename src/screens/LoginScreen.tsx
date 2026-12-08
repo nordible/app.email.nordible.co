@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, BackHandler } from 'react-native';
+import { Alert, BackHandler, Linking } from 'react-native';
 import { APP_CONFIG } from '../config';
 import { useAuthStore } from '../stores/auth-store';
 import { useAccountStore } from '../stores/account-store';
@@ -695,6 +695,9 @@ export default function LoginScreen({ onLogin, isAddMode = false, onCancel }: Lo
               setEmail(value);
             }}
             onSubmit={() => void handleEmailContinue()}
+            onSignUp={!isAddMode ? () => {
+              void Linking.openURL(APP_CONFIG.websiteUrl).catch(() => undefined);
+            } : undefined}
             isSearching={searching}
             notice={notice}
             suggestions={emailSuggestions}

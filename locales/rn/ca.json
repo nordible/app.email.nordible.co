@@ -767,7 +767,9 @@
       "server_cert_active": "S'inicia la sessió amb el certificat de client «{alias}». Toqueu per triar-ne un altre.",
       "server_cert_clear": "Inicia la sessió sense el certificat",
       "server_cert_failed": "No s'ha pogut triar cap certificat",
-      "server_cert_hint": "El vostre servidor demana un certificat de client? Trieu-ne un d'instal·lat en aquest dispositiu."
+      "server_cert_hint": "El vostre servidor demana un certificat de client? Trieu-ne un d'instal·lat en aquest dispositiu.",
+      "no_account": "No tens compte?",
+      "sign_up": "Registra't"
     }
   },
   "offline": {

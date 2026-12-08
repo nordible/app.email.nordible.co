@@ -767,7 +767,9 @@
       "server_cert_active": "Logowanie z certyfikatem klienta „{alias}”. Stuknij, aby wybrać inny.",
       "server_cert_clear": "Zaloguj się bez certyfikatu",
       "server_cert_failed": "Nie udało się wybrać certyfikatu",
-      "server_cert_hint": "Czy Twój serwer wymaga certyfikatu klienta? Wybierz jeden z zainstalowanych na tym urządzeniu."
+      "server_cert_hint": "Czy Twój serwer wymaga certyfikatu klienta? Wybierz jeden z zainstalowanych na tym urządzeniu.",
+      "no_account": "Nie masz konta?",
+      "sign_up": "Zarejestruj się"
     }
   },
   "offline": {

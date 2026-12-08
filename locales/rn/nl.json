@@ -767,7 +767,9 @@
       "server_cert_active": "Inloggen met het clientcertificaat \"{alias}\". Tik om een ander te kiezen.",
       "server_cert_clear": "Inloggen zonder het certificaat",
       "server_cert_failed": "Kan geen certificaat kiezen",
-      "server_cert_hint": "Vraagt je server om een clientcertificaat? Kies er een dat op dit apparaat is geïnstalleerd."
+      "server_cert_hint": "Vraagt je server om een clientcertificaat? Kies er een dat op dit apparaat is geïnstalleerd.",
+      "no_account": "Heb je nog geen account?",
+      "sign_up": "Registreren"
     }
   },
   "offline": {

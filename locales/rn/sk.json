@@ -766,7 +766,9 @@
       "server_cert_active": "Prihlasovanie pomocou klientskeho certifikátu „{alias}“. Ťuknutím vyberiete iný.",
       "server_cert_clear": "Prihlásiť sa bez certifikátu",
       "server_cert_failed": "Certifikát sa nepodarilo vybrať",
-      "server_cert_hint": "Vyžaduje váš server klientsky certifikát? Vyberte niektorý z nainštalovaných v tomto zariadení."
+      "server_cert_hint": "Vyžaduje váš server klientsky certifikát? Vyberte niektorý z nainštalovaných v tomto zariadení.",
+      "no_account": "Nemáte účet?",
+      "sign_up": "Zaregistrovať sa"
     }
   },
   "offline": {

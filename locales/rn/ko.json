@@ -765,7 +765,9 @@
       "server_cert_active": "클라이언트 인증서 \"{alias}\"(으)로 로그인해요. 다른 인증서를 선택하려면 탭하세요.",
       "server_cert_clear": "인증서 없이 로그인",
       "server_cert_failed": "인증서를 선택하지 못했어요",
-      "server_cert_hint": "서버에서 클라이언트 인증서를 요구하나요? 이 기기에 설치된 인증서를 선택해 주세요."
+      "server_cert_hint": "서버에서 클라이언트 인증서를 요구하나요? 이 기기에 설치된 인증서를 선택해 주세요.",
+      "no_account": "계정이 없으신가요?",
+      "sign_up": "회원가입"
     }
   },
   "offline": {

@@ -766,7 +766,9 @@
       "server_cert_active": "正在使用用戶端憑證「{alias}」登入。點一下可選擇其他憑證。",
       "server_cert_clear": "不使用憑證登入",
       "server_cert_failed": "無法選擇憑證",
-      "server_cert_hint": "您的伺服器要求用戶端憑證嗎？請選擇此裝置上已安裝的憑證。"
+      "server_cert_hint": "您的伺服器要求用戶端憑證嗎？請選擇此裝置上已安裝的憑證。",
+      "no_account": "還沒有帳號嗎？",
+      "sign_up": "註冊"
     }
   },
   "offline": {

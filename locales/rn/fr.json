@@ -771,7 +771,9 @@
       "server_cert_active": "Connexion avec le certificat client « {alias} ». Touchez pour en choisir un autre.",
       "server_cert_clear": "Se connecter sans le certificat",
       "server_cert_failed": "Impossible de choisir un certificat",
-      "server_cert_hint": "Votre serveur demande-t-il un certificat client ? Choisissez-en un installé sur cet appareil."
+      "server_cert_hint": "Votre serveur demande-t-il un certificat client ? Choisissez-en un installé sur cet appareil.",
+      "no_account": "Vous n'avez pas de compte ?",
+      "sign_up": "S'inscrire"
     }
   },
   "offline": {

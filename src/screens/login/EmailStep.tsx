@@ -16,6 +16,7 @@ interface EmailStepProps {
   onChange: (value: string) => void;
   onSubmit: () => void;
   onKnowServer?: () => void;
+  onSignUp?: () => void;
   isSearching: boolean;
   notice?: { title: string; detail?: string } | null;
   /** Addresses used before on this device, offered as one-tap fills. */
@@ -32,6 +33,7 @@ export default function EmailStep({
   onChange,
   onSubmit,
   onKnowServer,
+  onSignUp,
   isSearching,
   notice,
   suggestions = [],
@@ -108,6 +110,17 @@ export default function EmailStep({
           <Text style={styles.linkText}>{t('login.mobile.know_server', 'I know my server address')}</Text>
         </Pressable>
       ) : null}
+
+      {onSignUp ? (
+        <View style={styles.signUpSection}>
+          <Text style={styles.signUpPrompt}>
+            {t('login.mobile.no_account', "Don't have an account?")}
+          </Text>
+          <Button variant="outline" size="md" onPress={onSignUp} disabled={isSearching}>
+            {t('login.mobile.sign_up', 'Sign up')}
+          </Button>
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -136,5 +149,7 @@ function makeStyles(c: ThemePalette) {
     suggestionText: { ...typography.caption, color: c.textSecondary },
     link: { alignItems: 'center', paddingVertical: spacing.sm },
     linkText: { ...typography.body, color: c.textMuted },
+    signUpSection: { gap: spacing.sm, marginTop: spacing.xs },
+    signUpPrompt: { ...typography.caption, color: c.textSecondary, textAlign: 'center' },
   });
 }

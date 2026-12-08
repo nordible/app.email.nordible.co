@@ -764,7 +764,9 @@
       "server_cert_active": "Logger ind med klientcertifikatet \"{alias}\". Tryk for at vælge et andet.",
       "server_cert_clear": "Log ind uden certifikatet",
       "server_cert_failed": "Kunne ikke vælge et certifikat",
-      "server_cert_hint": "Beder din server om et klientcertifikat? Vælg et, der er installeret på denne enhed."
+      "server_cert_hint": "Beder din server om et klientcertifikat? Vælg et, der er installeret på denne enhed.",
+      "no_account": "Har du ikke en konto?",
+      "sign_up": "Opret konto"
     }
   },
   "offline": {

@@ -1516,7 +1516,9 @@
       "unencrypted": "Krüpteerimata ühendus",
       "use_password": "Logi hoopis parooliga sisse",
       "username_label": "E-post või kasutajanimi",
-      "your_server": "sinu server"
+      "your_server": "sinu server",
+      "no_account": "Kas teil pole kontot?",
+      "sign_up": "Registreeru"
     }
   },
   "notifications": {

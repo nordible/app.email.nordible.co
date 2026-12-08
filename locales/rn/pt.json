@@ -770,7 +770,9 @@
       "server_cert_active": "Entrando com o certificado de cliente “{alias}”. Toque para escolher outro.",
       "server_cert_clear": "Entrar sem o certificado",
       "server_cert_failed": "Não foi possível escolher um certificado",
-      "server_cert_hint": "Seu servidor pede um certificado de cliente? Escolha um instalado neste dispositivo."
+      "server_cert_hint": "Seu servidor pede um certificado de cliente? Escolha um instalado neste dispositivo.",
+      "no_account": "Não tem uma conta?",
+      "sign_up": "Criar conta"
     }
   },
   "offline": {

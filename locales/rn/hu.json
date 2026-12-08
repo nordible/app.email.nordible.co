@@ -763,7 +763,9 @@
       "server_cert_active": "Bejelentkezés a(z) „{alias}” klienstanúsítvánnyal. Koppints, ha másikat választanál.",
       "server_cert_clear": "Bejelentkezés tanúsítvány nélkül",
       "server_cert_failed": "Nem sikerült tanúsítványt választani",
-      "server_cert_hint": "A szervered klienstanúsítványt kér? Válassz egyet az eszközre telepítettek közül."
+      "server_cert_hint": "A szervered klienstanúsítványt kér? Válassz egyet az eszközre telepítettek közül.",
+      "no_account": "Még nincs fiókja?",
+      "sign_up": "Regisztráció"
     }
   },
   "offline": {

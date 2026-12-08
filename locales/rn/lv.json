@@ -766,7 +766,9 @@
       "server_cert_active": "Pierakstīšanās ar klienta sertifikātu “{alias}”. Pieskarieties, lai izvēlētos citu.",
       "server_cert_clear": "Pierakstīties bez sertifikāta",
       "server_cert_failed": "Neizdevās izvēlēties sertifikātu",
-      "server_cert_hint": "Vai jūsu serveris pieprasa klienta sertifikātu? Izvēlieties kādu, kas instalēts šajā ierīcē."
+      "server_cert_hint": "Vai jūsu serveris pieprasa klienta sertifikātu? Izvēlieties kādu, kas instalēts šajā ierīcē.",
+      "no_account": "Vai jums nav konta?",
+      "sign_up": "Reģistrēties"
     }
   },
   "offline": {

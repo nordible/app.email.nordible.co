@@ -764,7 +764,9 @@
       "server_cert_active": "Logger på med klientsertifikatet «{alias}». Trykk for å velge et annet.",
       "server_cert_clear": "Logg på uten sertifikatet",
       "server_cert_failed": "Kunne ikke velge et sertifikat",
-      "server_cert_hint": "Ber serveren din om et klientsertifikat? Velg et som er installert på denne enheten."
+      "server_cert_hint": "Ber serveren din om et klientsertifikat? Velg et som er installert på denne enheten.",
+      "no_account": "Har du ikke en konto?",
+      "sign_up": "Registrer deg"
     }
   },
   "offline": {

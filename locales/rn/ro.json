@@ -767,7 +767,9 @@
       "server_cert_active": "Autentificare cu certificatul de client „{alias}”. Atingeți pentru a alege altul.",
       "server_cert_clear": "Autentificare fără certificat",
       "server_cert_failed": "Nu s-a putut alege un certificat",
-      "server_cert_hint": "Serverul dvs. cere un certificat de client? Alegeți unul instalat pe acest dispozitiv."
+      "server_cert_hint": "Serverul dvs. cere un certificat de client? Alegeți unul instalat pe acest dispozitiv.",
+      "no_account": "Nu aveți un cont?",
+      "sign_up": "Înregistrare"
     }
   },
   "offline": {

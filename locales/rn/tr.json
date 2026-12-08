@@ -768,7 +768,9 @@
       "server_cert_active": "\"{alias}\" istemci sertifikasıyla giriş yapılıyor. Başka birini seçmek için dokunun.",
       "server_cert_clear": "Sertifika olmadan giriş yap",
       "server_cert_failed": "Sertifika seçilemedi",
-      "server_cert_hint": "Sunucunuz istemci sertifikası mı istiyor? Bu cihazda yüklü olan birini seçin."
+      "server_cert_hint": "Sunucunuz istemci sertifikası mı istiyor? Bu cihazda yüklü olan birini seçin.",
+      "no_account": "Hesabınız yok mu?",
+      "sign_up": "Kayıt ol"
     }
   },
   "offline": {

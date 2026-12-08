@@ -766,7 +766,9 @@
       "server_cert_active": "正在使用客户端证书“{alias}”登录。点按可选择其他证书。",
       "server_cert_clear": "不使用证书登录",
       "server_cert_failed": "无法选择证书",
-      "server_cert_hint": "您的服务器要求客户端证书吗？请选择此设备上已安装的证书。"
+      "server_cert_hint": "您的服务器要求客户端证书吗？请选择此设备上已安装的证书。",
+      "no_account": "还没有账号？",
+      "sign_up": "注册"
     }
   },
   "offline": {
