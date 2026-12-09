@@ -5,6 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Bell, ArrowRight, X } from './icons';
 import { spacing, radius, typography, type ThemePalette } from '../theme/tokens';
 import { useColors } from '../theme/colors';
+import { APP_CONFIG } from '../config';
 
 interface Announcement {
   id: string;
@@ -17,9 +18,7 @@ interface Announcement {
 }
 
 const STORAGE_KEY_PREFIX = 'dismissed_announcement_';
-const API_URL = (process.env.EXPO_PUBLIC_WEBSITE_URL
-  ? `${process.env.EXPO_PUBLIC_WEBSITE_URL.replace(/\/+$/, '')}/api/announcement`
-  : 'https://email.nordible.co/api/announcement');
+const API_URL = `${APP_CONFIG.websiteUrl.replace(/\/+$/, '')}/api/announcement`;
 
 export function AnnouncementBanner(): React.ReactElement | null {
   const c = useColors();
