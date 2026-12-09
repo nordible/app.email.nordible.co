@@ -7,6 +7,7 @@
     "start": "expo start",
     "android": "expo run:android --variant githubDebug",
     "ios": "expo run:ios",
+    "ios:submit": "node scripts/submit-ios.mjs",
     "web": "expo start --web",
     "postinstall": "patch-package",
     "test": "vitest run",
