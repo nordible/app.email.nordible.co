@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('../jmap-client', () => ({
   jmapClient: {
@@ -51,9 +51,15 @@ const sent = () => mockRequest.mock.calls.map(([calls, using]) => ({ calls: call
 const queries = () => sent().flatMap((b) => b.calls).filter(([m]) => m === 'x:ArchivedItem/query');
 
 beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  vi.setSystemTime(new Date('2026-10-25T12:00:00Z'));
   vi.clearAllMocks();
   resetArchiveFilterMemory();
   setSession(true);
+});
+
+afterEach(() => {
+  vi.useRealTimers();
 });
 
 describe('archived items API', () => {

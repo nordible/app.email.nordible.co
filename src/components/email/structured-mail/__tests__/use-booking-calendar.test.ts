@@ -107,7 +107,18 @@ beforeEach(() => {
   useCalendarSubscriptionsStore.setState({ subscriptions: [] });
 });
 
+const mountedHooks: Array<{ unmount: () => void }> = [];
+
+function mountHook<T>(fn: () => T) {
+  const hook = renderHook(fn);
+  mountedHooks.push(hook);
+  return hook;
+}
+
 afterEach(() => {
+  while (mountedHooks.length > 0) {
+    mountedHooks.pop()!.unmount();
+  }
   vi.useRealTimers();
   useCalendarStore.setState(initialCalendar, true);
   useCalendarSubscriptionsStore.setState(initialSubscriptions, true);
@@ -115,7 +126,7 @@ afterEach(() => {
 });
 
 async function settled(card: StructuredCard | null) {
-  const hook = renderHook(() => useBookingCalendar(card, EMAIL));
+  const hook = mountHook(() => useBookingCalendar(card, EMAIL));
   await waitFor(() => expect(hook.current.status).not.toBe('loading'));
   return hook;
 }
@@ -232,15 +243,15 @@ describe('useBookingCalendar', () => {
 
   it('shows nothing for a booking that is over', async () => {
     vi.setSystemTime(new Date('2026-12-02T12:00:00Z'));
-    expect(renderHook(() => useBookingCalendar(null, EMAIL)).current.status).toBe('hidden');
+    expect(mountHook(() => useBookingCalendar(null, EMAIL)).current.status).toBe('hidden');
     const booking = await bookingFrom([OUT]);
-    expect(renderHook(() => useBookingCalendar(booking, EMAIL)).current.status).toBe('hidden');
+    expect(mountHook(() => useBookingCalendar(booking, EMAIL)).current.status).toBe('hidden');
     expect(findEventsByUid).not.toHaveBeenCalled();
   });
 
   it('shows nothing for shipments', () => {
     const shipment: StructuredCard = { kind: 'shipment', key: 'shipment|order:1', orderNumber: '1', items: [], parcels: [], source: 'json-ld' };
-    expect(renderHook(() => useBookingCalendar(shipment, EMAIL)).current.status).toBe('hidden');
+    expect(mountHook(() => useBookingCalendar(shipment, EMAIL)).current.status).toBe('hidden');
   });
 
   it('shows nothing when the lookup fails, rather than risk a duplicate', async () => {
@@ -292,7 +303,7 @@ describe('useBookingCalendar', () => {
     it('drops a lookup that lands after the account changed', async () => {
       let answer: (events: CalendarEvent[]) => void = () => undefined;
       findEventsByUid.mockImplementation(() => new Promise<CalendarEvent[]>((resolve) => { answer = resolve; }));
-      const hook = renderHook(() => useBookingCalendar(OUT_BOOKING!, EMAIL));
+      const hook = mountHook(() => useBookingCalendar(OUT_BOOKING!, EMAIL));
       expect(hook.current.status).toBe('loading');
       useCalendarStore.getState().reset();
       useCalendarStore.setState({ calendars: [cal('cal-default', { isDefault: true })], createEvent, updateEvent, deleteEvent });
@@ -333,7 +344,7 @@ beforeEach(async () => {
 
 /** BookingCalendarActions with its own state; the tree is rendered from the latest output. */
 function mountActions(booking: Booking) {
-  const hook = renderHook(() => BookingCalendarActions({ booking, email: EMAIL }));
+  const hook = mountHook(() => BookingCalendarActions({ booking, email: EMAIL }));
   return { hook, tree: (): HostNode => render(hook.current ?? createElement('View')) };
 }
 
